@@ -1,0 +1,2 @@
+# Sudoku
+Experimental sudoku analysis
